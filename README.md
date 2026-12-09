@@ -21,7 +21,7 @@ cover roughly 9 x 8 km in central-eastern Siaya. However no dataset has both SOC
 | LT-ISFM / SOM | 10.25502/be9y-xh75/d | Maize yields, Sidada, 2005-2021 |
 | AfSIS Sidindi | 10.25502/20180814/1446/HJ | On-farm yields, 2010 long rains |
 
-Full inventory and the 28 logged quality issues: [`docs/data_inventory.md`](docs/data_inventory.md).
+Full inventory and the 28 logged quality issues: [`data inventory`](docs/harmonised_data_qc.pdf).
 
 ## How to run
 
