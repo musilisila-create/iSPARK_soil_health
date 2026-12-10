@@ -50,11 +50,12 @@ technical_note, investment_case   written by the author
 ## Status
 
 - [x] Task 1: data assembly, QC and inventory
-- [ ] Task 2: SOC model and scenarios
-- [ ] Task 3: calibration and testing
-- [ ] Task 4: investment case
+- [x] Task 2: SOC model and scenarios
+- [x] Task 3: calibration and testing
+- [x] Task 4: investment case
 - [ ] renv.lock, AI_USE.md, notes
 
 ## With more time
-
-<!-- Write in your own words. -->
+With more time, I would first collect better data, such as measured crop inputs and carbon fractions, clay, 
+and then compare other soil carbon models like RothC, because the model type changed our results very little
+while the data gaps limited them most.
