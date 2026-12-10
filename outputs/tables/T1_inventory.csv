@@ -1,0 +1,4 @@
+dataset,sites,plots,years,n_seasons_or_dates,treatments,organic_inputs,N_rates,variables,n_obs,n_flagged,county,role
+AfSIS-Sidindi,11,176,2010-2010,1,5,manure; none,0/100,yield_t_ha,214,10,Siaya/Kakamega,On-farm yield response (Task 4 check)
+INM3,1,192,2005-2015,6,44,manure; none,0/30/60/90,SOC_gkg,1152,9,Siaya,SOC calibration/testing (Tasks 2-3)
+LT-ISFM,1,69,2005-2021,33,23,calliandra; maize stover; manure; none; sawdust; tithonia,0/120,yield_t_ha_dm,2267,87,Siaya,"Long-term manure yield response (Tasks 2, 4)"

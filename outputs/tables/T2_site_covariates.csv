@@ -1,0 +1,4 @@
+site,dataset,latitude,longitude,county,T_mean,rain_mm,rain_cv,sg_bd,sg_clay_pct,sg_ph,sg_soc_gkg
+Madeya (INM3),INM3,0.144,34.404,Siaya,23.1,1899,0.23,1.2325,47.825,5.6,26.825
+Sidada,LT-ISFM,0.143,34.422,Siaya,23.1,1899,0.23,1.235,47.75,5.5,20.75
+Sidindi (AfSIS),AfSIS-Sidindi,0.121495327102804,34.403785046729,Siaya/Kakamega,23.1,1899,0.23,,,,

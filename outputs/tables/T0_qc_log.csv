@@ -1,0 +1,29 @@
+id,dataset,issue,n_records,action,check
+1,INM3,"Dataset also contains the CT1 tillage trial (Nyabeda), not a manure trial",768,CT1 rows dropped; only INM3 kept,""
+2,INM3,Residue management (R+/R-) present in source sheet but dropped by CAROB script,1152,Re-joined from source file by plot number,""
+3,INM3,Manure (FYM) rate missing in CAROB (only +/- FYM recorded),576,Set to 4 t DM/ha/season from Sommer et al. (2018),Rate confirmed in CIAT model report (Sommer 2017) and AGEE paper
+4,INM3,Inconsistent rotation label ('maize;tephrosia' vs 'maize; tephrosia'),192,Recoded to 'maize; tephrosia intercrop' (Rotation code 'Intercr' in source),""
+5,INM3,SOC recorded as 'Missing' in source,7,"Kept as NA, flagged 'missing'; excluded from fitting",""
+6,INM3,Implausible SOC values (> 40 % from median of same treatment and date; ~2x neighbours),2,"Flagged 'outlier'; excluded from calibration, kept in file",107 2011-08-30 4.36 2.26; 307 2009-08-31 4.34 2.44
+7,INM3,SOC depth and bulk density not in CAROB,1152,Depth 15 cm and BD 1.10 g/cm3 from Sommer et al. (2018); used for g/kg -> t C/ha,""
+8,INM3,No maize yields in this dataset (CAROB yield column empty),1152,"Crop C inputs for the model taken from Sidada yields (2 km away, same design family)",""
+9,LT-ISFM,"Three of four sites are outside Siaya (Aludeka=Busia; Embu, Machanga=central/eastern Kenya)",7354,Dropped; only Sidada (Siaya) kept,""
+10,LT-ISFM,OM_type 'MS' (maize stover) and 'CL4' recoded to 'unknown' by CAROB,398,Source code restored; MS = maize stover; CL4 rows dropped (undocumented code),""
+11,LT-ISFM,"OM_amount is kg C/ha/yr in the source dictionary, stored by CAROB as kg/ha of material",1978,Kept as t C/ha/yr; converted to t DM/ha/season with manure C fraction 0.25 (assumption),""
+12,LT-ISFM,Season labels swapped by CAROB (source LRS = long rains mapped to 'short rains'),2216,Season re-derived from harvest month (Jun-Oct = long rains; Nov-Feb = short rains),Source LRS rows are harvested Jul-Sep; SRS rows Jan-Feb
+13,LT-ISFM,One harvest in December labelled LRS in source (2017: 138 rows in one season),69,Assigned to short rains 2017 by harvest month,""
+14,LT-ISFM,Records without plot number (2013 and 2014 long rains),6,Dropped (cannot be linked to a plot; one is labelled CT but has 120 kg N),""
+15,LT-ISFM,"Duplicate plot x season yields (same plot, treatment and date, different values)",24,Averaged per plot and season; flagged 'dup_averaged',"Plots 13, 30, 51 (control CT, 0 N, 60 P), 2012-2014; second values in contiguous ID blocks, suggesting a repeated data-entry batch"
+16,LT-ISFM,Yield moisture basis not recorded in CAROB (yield_isfresh = NA),2267,"Source dictionary states t/ha dry-matter basis; kept as DM, converted to 13.5% moisture only for economics",""
+17,LT-ISFM,Plot treatment label changes within the trial (N rate swapped between two plots in the first records),4,Flagged 'treatment_inconsistent'; excluded from yield-gain estimates (cannot tell which label is correct),"Plots 41 and 42, 2005; the other 31 seasons are consistent"
+18,LT-ISFM,Grain yield > 12 t DM/ha (max 17.5),10,Flagged; excluded from yield-gain estimates,""
+19,LT-ISFM,Grain yield <= 0.1 t/ha (possible crop failure or missing coded as ~0),1,Flagged; excluded (cannot tell failure from missing),""
+20,AfSIS-Sidindi,Planting dates span 2007-2013 for a single 2010 long-rains trial (CAROB notes dates 'are a mess'),93,"All plots assigned to long rains 2010 (dataset and trial IDs 'Sidi2010', file 'lr2010')",""
+21,AfSIS-Sidindi,Several farms share coordinates (18 coordinate pairs for 23 farms; 2 decimals),5,Kept; coordinates used only for county check and covariates at ~1 km,""
+22,AfSIS-Sidindi,Manure rate (10 t/ha) given without fresh/dry basis or quality,23,Kept as reported; treated as fresh weight in economics (stated assumption),""
+23,AfSIS-Sidindi,"Yield moisture basis unknown ('Grn_yld_adj', yield_moisture = NA)",214,"Kept as reported; used only as a within-farm difference (NPK+Manure minus NPK), where basis cancels",""
+24,AfSIS-Sidindi,"Unbalanced design: 7-10 plots per farm (NPK replicated on some farms, some treatments missing)",7,Paired comparison uses only farms with both NPK and NPK+Manure plots,""
+25,AfSIS-Sidindi,Farm recorded as Siaya but its (rounded) coordinates fall just inside Kakamega,1,Flagged 'county_uncertain'; excluded from the Siaya yield-gain estimate,Sidi2010a161 Bushieni 0.17 34.44
+26,LT-ISFM,Suspect season: short rains 2019 holds 9 of 10 yields > 12 t/ha; remaining mean 7.4 vs typical 3.4 t DM/ha for that season,69,"Whole season flagged 'suspect_season'; excluded from main yield-gain estimate, included in sensitivity",""
+27,INM3,2013 SOC dip in manure plots (19.4 g/kg) then rebound in 2015 (20.1 g/kg); suggests sampling/lab batch effect,192,"Retained; model is fitted to the trend, and 2013 is in the test period, so the effect is visible in test metrics",""
+28,All,County not recorded in INM3 and LT-ISFM; AfSIS records 'Siaya',20,"Point-in-polygon check vs geoBoundaries ADM1: Kakamega=1, Siaya=19",""

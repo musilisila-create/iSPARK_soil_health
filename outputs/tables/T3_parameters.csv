@@ -1,0 +1,15 @@
+parameter,value,unit,description,source,status
+k1_ref,0.8,1/yr,Young-pool decay at Ultuna,"Andren & Katterer 1997, Ecol Appl 7:1226",fixed
+k2_ref,0.00605,1/yr,Old-pool decay at Ultuna,Andren & Katterer 1997,calibrated in Task 3
+r_clim,6.27,-,"Climate scalar, RothC fT(23.1 C)/fT(5.5 C)",Coleman & Jenkinson 1996; NASA POWER 2005-2015,fixed (derived)
+h_crop,0.35,-,"Humification, root + rhizodeposit C","Katterer et al. 2011, Agric Ecosyst Environ 141:184",fixed
+h_manure,0.27,-,"Humification, farmyard manure",Katterer et al. 2011,calibrated in Task 3
+HI,0.45,-,Maize harvest index,"Bolinder et al. 2007, Agric Ecosyst Environ 118:29",fixed
+RS,0.18,-,Root:shoot ratio (maize),Bolinder et al. 2007,fixed
+extra_root,0.65,-,Rhizodeposition / root C,Bolinder et al. 2007,fixed
+c_frac_plant,0.45,g C/g DM,C content of plant DM,Bolinder et al. 2007,fixed
+stover_ret,0,-,Share of stover left in field,"Assumption: removed, typical on farms",fixed
+fym_t_dm_season,4,t DM/ha/season,"Manure rate, 2 seasons/yr","Brief (4 t/ha) read as INM3 design, Sommer et al. 2018",fixed
+c_frac_fym,0.25,g C/g DM,C content of smallholder FYM,Assumption (typical 0.20-0.35),fixed
+bd,1.1,g/cm3,Bulk density 0-15 cm,Sommer et al. 2018,fixed
+depth_cm,15,cm,SOC layer depth,Sommer et al. 2018,fixed

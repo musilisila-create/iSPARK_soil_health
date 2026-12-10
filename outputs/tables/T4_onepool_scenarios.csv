@@ -1,0 +1,34 @@
+scenario,label,year,SOC_t_ha,SOC_gkg
+a,"a: 90 N + 60 P, no manure",2005,37.957,23.004
+a,"a: 90 N + 60 P, no manure",2006,37.398,22.665
+a,"a: 90 N + 60 P, no manure",2007,36.86,22.339
+a,"a: 90 N + 60 P, no manure",2008,36.342,22.025
+a,"a: 90 N + 60 P, no manure",2009,35.843,21.723
+a,"a: 90 N + 60 P, no manure",2010,35.363,21.432
+a,"a: 90 N + 60 P, no manure",2011,34.901,21.152
+a,"a: 90 N + 60 P, no manure",2012,34.456,20.882
+a,"a: 90 N + 60 P, no manure",2013,34.027,20.622
+a,"a: 90 N + 60 P, no manure",2014,33.615,20.373
+a,"a: 90 N + 60 P, no manure",2015,33.218,20.132
+b,"b: manure 4 t/ha, no fertilizer",2005,37.957,23.004
+b,"b: manure 4 t/ha, no fertilizer",2006,38.011,23.037
+b,"b: manure 4 t/ha, no fertilizer",2007,38.063,23.069
+b,"b: manure 4 t/ha, no fertilizer",2008,38.114,23.099
+b,"b: manure 4 t/ha, no fertilizer",2009,38.162,23.128
+b,"b: manure 4 t/ha, no fertilizer",2010,38.209,23.157
+b,"b: manure 4 t/ha, no fertilizer",2011,38.253,23.184
+b,"b: manure 4 t/ha, no fertilizer",2012,38.297,23.21
+b,"b: manure 4 t/ha, no fertilizer",2013,38.338,23.235
+b,"b: manure 4 t/ha, no fertilizer",2014,38.378,23.26
+b,"b: manure 4 t/ha, no fertilizer",2015,38.417,23.283
+c,c: manure 4 t/ha + 90 N + 60 P,2005,37.957,23.004
+c,c: manure 4 t/ha + 90 N + 60 P,2006,38.166,23.131
+c,c: manure 4 t/ha + 90 N + 60 P,2007,38.367,23.253
+c,c: manure 4 t/ha + 90 N + 60 P,2008,38.56,23.37
+c,c: manure 4 t/ha + 90 N + 60 P,2009,38.747,23.483
+c,c: manure 4 t/ha + 90 N + 60 P,2010,38.926,23.592
+c,c: manure 4 t/ha + 90 N + 60 P,2011,39.099,23.696
+c,c: manure 4 t/ha + 90 N + 60 P,2012,39.265,23.797
+c,c: manure 4 t/ha + 90 N + 60 P,2013,39.425,23.894
+c,c: manure 4 t/ha + 90 N + 60 P,2014,39.579,23.988
+c,c: manure 4 t/ha + 90 N + 60 P,2015,39.728,24.077

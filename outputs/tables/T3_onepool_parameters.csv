@@ -1,0 +1,16 @@
+parameter,value,unit,meaning,source,task3
+k,0.038,1/yr,SOC decay rate at Madeya = k_ref x r_clim,Derived,calibrated
+k_ref,0.00605,1/yr,Stable-SOC decay rate at Ultuna (ICBM old pool),Andren & Katterer 1997,-
+r_clim,6.275,-,"Climate scalar, RothC fT(23.1 C) / fT(5.5 C)",Coleman & Jenkinson 1996; NASA POWER 2005-2015,fixed
+h_crop,0.35,-,Humification of root + rhizodeposit C,Katterer et al. 2011,fixed
+h_stover,0.125,-,Humification of above-ground residues (stover),Andren & Katterer 1997,fixed
+h_man,0.27,-,Humification of farmyard manure C,Katterer et al. 2011,calibrated
+HI,0.45,-,Maize harvest index,Bolinder et al. 2007,fixed
+RS,0.18,-,Root:shoot ratio,Bolinder et al. 2007,fixed
+extra_root,0.65,-,Rhizodeposits as share of root C,Bolinder et al. 2007,fixed
+c_plant,0.45,g C/g DM,C content of plant dry matter,Bolinder et al. 2007,fixed
+stover_ret,0,-,Share of stover left in field (scenarios),"Assumption: removed for fodder, typical on farms",fixed
+fym_t_dm_yr,8,t DM/ha/yr,FYM rate: 4 t DM/ha in each of 2 seasons,"Brief (4 t/ha) read as the INM3 design, Sommer et al. 2018",fixed
+c_fym,0.25,g C/g DM,C content of smallholder FYM,Assumption (literature range 0.20-0.35),fixed
+bd,1.1,g/cm3,"Bulk density, 0-15 cm",Sommer et al. 2018,fixed
+depth_cm,15,cm,Depth of SOC layer,Sommer et al. 2018,fixed
